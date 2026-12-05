@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 水岸边的生命 - 2026-12-05
+![水岸边的生命](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
+> [了解更多](https://www.bing.com/search?q=%E9%B2%8D%E6%9B%BC%E6%B5%B7%E6%BB%A9%E7%BA%A2%E6%A0%91%E6%9E%97%E8%BF%90%E6%B2%B3+%E8%90%A8%E5%B0%BC%E8%B4%9D%E5%B0%94%E5%B2%9B+%E4%BD%9B%E7%BD%97%E9%87%8C%E8%BE%BE%E5%B7%9E&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-05.jpg)
+
+
+
 ## 让野外的斑点身影长存 - 2026-12-04
 ![让野外的斑点身影长存](https://cn.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -51,16 +61,6 @@
 > [了解更多](https://www.bing.com/search?q=%E7%B4%A2%E9%A9%AC%E8%8B%A5%E4%BC%8A%E5%B2%9B+%E6%8C%AA%E5%A8%81&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/11/2026-11-29.jpg)
-
-
-
-## 跨越时光的桥梁 - 2026-11-28
-![跨越时光的桥梁](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 捷克布拉格老城区与伏尔塔瓦河 (© Lara_Uhryn/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E5%B8%83%E6%8B%89%E6%A0%BC%E7%9A%84%E6%A1%A5%E6%A2%81&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/11/2026-11-28.jpg)
 
 
 
