@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 冬日的静谧雪境 - 2026-12-07
+![冬日的静谧雪境](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
+> [了解更多](https://www.bing.com/search?q=%E5%A4%A7%E9%9B%AA%E8%8A%82%E6%B0%94&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-07.jpg)
+
+
+
 ## 童话般的全景 - 2026-12-06
 ![童话般的全景](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -51,16 +61,6 @@
 > [了解更多](https://www.bing.com/search?q=%E7%93%A6%E8%8E%B1%E5%A1%94+%E9%A9%AC%E8%80%B3%E4%BB%96&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-02.jpg)
-
-
-
-## 滑移中的斯凯岛 - 2026-11-30
-![滑移中的斯凯岛](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E8%8B%8F%E6%A0%BC%E5%85%B0%E6%96%AF%E5%87%AF%E5%B2%9B%E7%89%B9%E7%BD%97%E7%89%B9%E5%B0%BC%E4%BB%80%E5%8D%8A%E5%B2%9B&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/11/2026-11-30.jpg)
 
 
 
