@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 北极光之舞 - 2026-12-08
+![北极光之舞](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
+> [了解更多](https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-08.jpg)
+
+
+
 ## 冬日的静谧雪境 - 2026-12-07
 ![冬日的静谧雪境](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
