@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 白雪与山辉 - 2026-12-16
+![白雪与山辉](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)
+> [了解更多](https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-16.jpg)
+
+
+
 ## 观鸟爱好者，集合！ - 2026-12-14
 ![观鸟爱好者，集合！](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -51,16 +61,6 @@
 > [了解更多](https://www.bing.com/search?q=%E9%98%BF%E6%B3%A2%E7%BD%97%E7%A5%9E%E5%BA%99+%E5%AE%89%E5%A1%94%E5%88%A9%E4%BA%9A&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-09.jpg)
-
-
-
-## 北极光之舞 - 2026-12-08
-![北极光之舞](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E6%A0%91&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-08.jpg)
 
 
 
