@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 沿途皆是风景 - 2026-12-17
+![沿途皆是风景](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+> [了解更多](https://www.bing.com/search?q=%E6%97%A5%E6%9C%AC%E5%8F%AA%E8%A7%81%E7%BA%BF&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-17.jpg)
+
+
+
 ## 白雪与山辉 - 2026-12-16
 ![白雪与山辉](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -41,16 +51,6 @@
 > [了解更多](https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-12.jpg)
-
-
-
-## 荒野的呼吸 - 2026-12-10
-![荒野的呼吸](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
-> [了解更多](https://www.bing.com/search?q=%E9%BB%87%E9%B9%BF&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-10.jpg)
 
 
 
