@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 黑白相映的冬天 - 2026-12-19
+![黑白相映的冬天](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+> [了解更多](https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-19.jpg)
+
+
+
 ## 灵感闪耀的光芒 - 2026-12-18
 ![灵感闪耀的光芒](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -51,16 +61,6 @@
 > [了解更多](https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-13.jpg)
-
-
-
-## 礼赞节日宠儿 - 2026-12-12
-![礼赞节日宠儿](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 一品红植株 (© egiadone/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E4%B8%80%E5%93%81%E7%BA%A2%E6%A4%8D%E6%A0%AA&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-12.jpg)
 
 
 
