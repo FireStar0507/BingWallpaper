@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 温暖极夜 - 2026-12-20
+![温暖极夜](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
+> [了解更多](https://www.bing.com/search?q=%E6%8C%AA%E5%A8%81%E5%93%88%E5%A7%86%E8%AF%BA%E4%BC%8A&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-20.jpg)
+
+
+
 ## 黑白相映的冬天 - 2026-12-19
 ![黑白相映的冬天](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -51,16 +61,6 @@
 > [了解更多](https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-14.jpg)
-
-
-
-## 身形虽小，强健坚韧 - 2026-12-13
-![身形虽小，强健坚韧](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 夕阳下的冰岛马 (© Jude Limage/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E5%86%B0%E5%B2%9B%E9%A9%AC&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-13.jpg)
 
 
 
