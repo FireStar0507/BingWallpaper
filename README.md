@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 班夫的美景 - 2026-12-21
+![班夫的美景](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+> [了解更多](https://www.bing.com/search?q=%E6%A2%A6%E8%8E%B2%E6%B9%96+%E7%8F%AD%E5%A4%AB%E5%9B%BD%E5%AE%B6%E5%85%AC%E5%9B%AD&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-21.jpg)
+
+
+
 ## 温暖极夜 - 2026-12-20
 ![温暖极夜](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -51,16 +61,6 @@
 > [了解更多](https://www.bing.com/search?q=%E6%B3%A2%E5%85%8B%E5%8D%A2%E5%8D%A1&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-16.jpg)
-
-
-
-## 观鸟爱好者，集合！ - 2026-12-14
-![观鸟爱好者，集合！](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 暴风雪中栖息在桤木上的白腰朱顶雀，纽约，美国 (© Marie Read/Minden Pictures)
-> [了解更多](https://www.bing.com/search?q=%E6%9C%B1%E9%A1%B6%E9%9B%80&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.CarduelisFlammea_ZH-CN6704504459_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-14.jpg)
 
 
 
