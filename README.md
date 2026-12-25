@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 节日快乐！ - 2026-12-25
+![节日快乐！](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)
+> [了解更多](https://www.bing.com/search?q=%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-25.jpg)
+
+
+
 ## 圣诞节前夜 - 2026-12-24
 ![圣诞节前夜](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -61,16 +71,6 @@
 > [了解更多](https://www.bing.com/search?q=%E5%A4%A7%E7%86%8A%E7%8C%AB&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-19.jpg)
-
-
-
-## 灵感闪耀的光芒 - 2026-12-18
-![灵感闪耀的光芒](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E6%8B%89%E6%96%AF%E4%BD%A9%E9%BD%90%E4%BA%9A%E9%9F%A6%E5%86%85%E9%9B%B7%E6%B8%AF&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-18.jpg)
 
 
 
