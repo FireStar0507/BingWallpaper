@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 初尝巧克力山 - 2026-12-29
+![初尝巧克力山](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)
+> [了解更多](https://www.bing.com/search?q=%E8%8F%B2%E5%BE%8B%E5%AE%BE%E8%96%84%E8%8D%B7%E5%B2%9B%E5%B7%A7%E5%85%8B%E5%8A%9B%E5%B1%B1&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-29.jpg)
+
+
+
 ## 砂岩上的雕刻 - 2026-12-28
 ![砂岩上的雕刻](https://cn.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -61,16 +71,6 @@
 > [了解更多](https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-23.jpg)
-
-
-
-## 最长之夜的金色光芒 - 2026-12-22
-![最长之夜的金色光芒](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E5%86%AC%E8%87%B3&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-22.jpg)
 
 
 
