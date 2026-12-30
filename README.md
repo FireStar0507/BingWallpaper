@@ -4,6 +4,16 @@
 
 ## 最近7天壁纸
 
+## 云端堡垒 - 2026-12-30
+![云端堡垒](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
+
+> 卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)
+> [了解更多](https://www.bing.com/search?q=%E6%84%8F%E5%A4%A7%E5%88%A9%E9%98%BF%E5%B8%83%E9%B2%81%E4%BD%90%E5%A4%A7%E5%8C%BA&form=hpcapt&mkt=zh-cn)
+
+[原图下载](https://cn.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-30.jpg)
+
+
+
 ## 初尝巧克力山 - 2026-12-29
 ![初尝巧克力山](https://cn.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
 
@@ -61,16 +71,6 @@
 > [了解更多](https://www.bing.com/search?q=%E5%B9%B3%E5%AE%89%E5%A4%9C&form=hpcapt&mkt=zh-cn)
 
 [原图下载](https://cn.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-24.jpg)
-
-
-
-## 披上璀璨灯饰 - 2026-12-23
-![披上璀璨灯饰](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4)
-
-> 穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)
-> [了解更多](https://www.bing.com/search?q=%E7%A9%B9%E9%A1%B6+%E7%88%B1%E4%B8%81%E5%A0%A1+%E5%9C%A3%E8%AF%9E%E8%8A%82&form=hpcapt&mkt=zh-cn)
-
-[原图下载](https://cn.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=3840&h=2160&rs=1&c=4) | [本地下载](images/2026/12/2026-12-23.jpg)
 
 
 
